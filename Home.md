@@ -2,7 +2,7 @@
 
 ### General
 
-This functionality will deliver the [Merkle tree]<sup>(1)</sup> root hash of a data collection in the form of a slice of bytes (```[][]byte```)
+This functionality will deliver the Merkle tree<sup>(1)</sup> root hash of a data collection in the form of a slice of bytes (```[][]byte```)
 
 <sup>(1)</sup>References:
 
