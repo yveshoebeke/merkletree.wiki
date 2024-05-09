@@ -1,5 +1,3 @@
-### Parameters
-
 There are 3 mandatory parameters and 1 optional.
 
 They are, in order:
