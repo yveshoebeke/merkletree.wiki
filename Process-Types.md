@@ -1,5 +1,3 @@
-### Process Types
-
 Processing of a data collection into a tree can result in a so called unbalanced situation. This will manifest itself when an odd number of elements are present in your data colletion (slice).
 
 The following will describe how this can be handled. When working with data that is part of an established scheme, like a blockchain for example, you should select the one that is used in that particular scheme.
