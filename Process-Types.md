@@ -16,17 +16,23 @@ All input slices depicted are based on the hashes of the words in the sentence "
 |right|27042f4e6eca7d0b2a7ee4026df2ecfa51d3339e6d122aa099118ecd8563bad9|
 |now|ed5eb9a37e2d8231af3388319b941995f6dc8755c56043d0cc52b5fe405a87de|
 
+---
+
 #### Pass Through
 
 The last element is passed through to the next branch.
 
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/PassThrough.png|alt=Pass Throughflow chart]]
 
+---
+
 #### Duplicate and Append
 
 This process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
 
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Duplicate and Append flow chart]]
+
+---
 
 #### Binary Tree
 
