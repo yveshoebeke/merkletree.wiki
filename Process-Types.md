@@ -4,7 +4,7 @@ The following will describe how this can be handled. When working with data that
 
 Notes: 
 
-* <sup>(1)</sup>
+* <sup>(1)</sup>Unbalanced is the inability to process *all* elements in a binary manner.
 * <sup>(2)</sup>You *must* declare one. There is no default.
 
 In the below process flow charts shown, all hashes are sha256.Sum256 and are hex string encoded for output. For brevity only the first and last 4 digits are shown.
