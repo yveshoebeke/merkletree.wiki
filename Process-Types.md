@@ -20,13 +20,13 @@ All input slices depicted are based on the hashes of the words in the sentence "
 
 The last element is passed through to the next branch.
 
-![Process Overview](docs/PassThrough.png)
+[[https://github.com/yveshoebeke/merkletree/blob/main/docs/PassThrough.png|alt=Pass Throughflow chart]]
 
 #### Duplicate and Append
 
 This process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
 
-[[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Process overview flow chart]]
+[[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Duplicate and Append flow chart]]
 
 #### Binary Tree
 
@@ -60,7 +60,7 @@ Examples:
 | 1327 | log2(1327) = 10.374 => 11 | 2<sup>11</sup> - 1327 = 2048 - 1327 = 721 |
 | 10000 | log2(10000) = 13.288 => 14 | 2<sup>14</sup> - 10000 = 16384 - 10000 = 6384 |
 
-![Process Overview](docs/BinaryTree.png)
+[[https://github.com/yveshoebeke/merkletree/blob/main/docs/BinaryTree.png|alt=Binary Tree chart]]
 
----
+
 
