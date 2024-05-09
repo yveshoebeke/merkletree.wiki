@@ -1,5 +1,3 @@
-### Proof
-
 ```shell
 go run proof/proof.go
 ```
