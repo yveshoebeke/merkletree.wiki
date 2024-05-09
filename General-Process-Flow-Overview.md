@@ -1,6 +1,6 @@
 
 
-![Process Overview](![Process overview flow chart](https://github.com/yveshoebeke/docs/ProcessOverview.png))
+![Process Overview](![Process overview flow chart](https://github.com/yveshoebeke/merkletree/docs/ProcessOverview.png))
 
 ---
 
