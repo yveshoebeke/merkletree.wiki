@@ -26,7 +26,7 @@ The last element is passed through to the next branch.
 
 This process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
 
-![Process Overview](docs/DupeAppend.png)
+[[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Process overview flow chart]]
 
 #### Binary Tree
 
