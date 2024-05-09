@@ -29,11 +29,15 @@ Note:
 * Registry signature: ```var AlgorithmRegistry map[string]CryptoFunc```
 * Function signature: ```type CryptoFunc func([]byte) []byte```
 
+---
+
 #### Data
 
 Expected data type: ```[][]byte```<sup>(2)</sup>
 
 <sup>(2)</sup>If empty will raise the *empty list* error.
+
+---
 
 #### Process Type
 
@@ -54,7 +58,9 @@ Notes:
     * *Duplicate and Append* is used in the Bitcoin cryptocurrency/blockchain.
     * *Pass Through* is used in the Monero cryptocurrency/blockchain.
 
-#### Initiate with encodeing
+---
+
+#### Initiate with encoding
 
 Boolean. If not provided, will default to ```false```. If set to ```true``` will direct the function to initialize all data in the data parameter to be encoded with the specified hashing algorithm. To be used in case your input contains unencoded data.
 
