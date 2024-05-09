@@ -1,8 +1,11 @@
-Processing of a data collection into a tree can result in a so called unbalanced situation. This will manifest itself when an odd number of elements are present in your data colletion (slice).
+Processing of a data collection into a tree can result in a so called unbalanced<sup>(1)</sup> situation. This will manifest itself when an odd number of elements are present in your data collection (slice).
 
-The following will describe how this can be handled. When working with data that is part of an established scheme, like a blockchain for example, you should select the one that is used in that particular scheme.
+The following will describe how this can be handled. When working with data that is part of an established scheme, like a blockchain for example, you should select the one that is used in that particular scheme<sup>(2)</sup>.
 
-Note: You *must* declare one. There is no default.
+Notes: 
+
+* <sup>(1)</sup>
+* <sup>(2)</sup>You *must* declare one. There is no default.
 
 In the below process flow charts shown, all hashes are sha256.Sum256 and are hex string encoded for output. For brevity only the first and last 4 digits are shown.
 
@@ -28,7 +31,7 @@ The last element is passed through to the next branch.
 
 #### Duplicate and Append
 
-This process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
+When the number of elements is odd, this process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
 
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Duplicate and Append flow chart]]
 
