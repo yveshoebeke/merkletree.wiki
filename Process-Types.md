@@ -72,10 +72,8 @@ Examples:
 |---------|-------|------|
 | 5 | log2(5) = 2.321 => 3 | 2<sup>3</sup> - 5 = 8 - 5 = 3 |
 | 1327 | log2(1327) = 10.374 => 11 | 2<sup>11</sup> - 1327 = 2048 - 1327 = 721 |
-| 2048<sup>(*)</sup> | log2(20480 = 11 => 11 | 2<sup>11</sup> - 2048 = 2048 - 2048 = 0 <sup>(*)exact of 2 to it's exponent)</sup> | 
+| 2048<sup>(*)</sup> | log2(2048) = 11 => 11 | 2<sup>11</sup> - 2048 = 2048 - 2048 = 0   <sup>(*)length is in the binary sequence.</sup> | 
  | 10000 | log2(10000) = 13.288 => 14 | 2<sup>14</sup> - 10000 = 16384 - 10000 = 6384 |
 
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/BinaryTree.png|alt=Binary Tree chart]]
-
-
 
