@@ -6,6 +6,7 @@ Notes:
 
 * <sup>(1)</sup>Unbalanced is the inability to process *all* elements in a binary manner.
 * <sup>(2)</sup>You *must* declare one. There is no default.
+* Each Process Type will generate a different root result.
 
 In the below process flow charts shown, all hashes are sha256.Sum256 and are hex string encoded for output. For brevity only the first and last 4 digits are depicted in the flow chart images.
 
@@ -25,6 +26,8 @@ All input slices depicted are based on the hashes of the words in the sentence "
 
 The last element is passed through to the next branch.
 
+<sup>(Monero blockchain)</sup>
+
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/PassThrough.png|alt=Pass Throughflow chart]]
 
 ---
@@ -32,6 +35,8 @@ The last element is passed through to the next branch.
 #### Duplicate and Append
 
 When the number of elements is odd, this process will create a duplicate of the last element and append it to the end of the slice, thus having in essence 2 equal data elements at the end, making the number of elements even.
+
+<sup>(Bitcoin blockchain)</sup>
 
 [[https://github.com/yveshoebeke/merkletree/blob/main/docs/DupeAppend.png|alt=Duplicate and Append flow chart]]
 
